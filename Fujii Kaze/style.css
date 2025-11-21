@@ -1,0 +1,149 @@
+
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: #fff5db;
+}
+header{
+    background-color: rgba(100, 100, 100, 0.8);
+    height: 11%;
+    width: 100%;
+    position: fixed;
+}
+h1{
+    color: white;
+    position: absolute;
+    left: 100px;
+    top: 0px;
+    line-height: 80px;
+    background-image: url(image/fujii.svg);
+    background-size: cover;
+    background-position: center;
+    width: 410px;
+    text-indent: -999999999 px;
+}
+
+header ul{
+    position: absolute;
+    right: 5vw;
+    top: 0;
+    line-height: 80px;
+
+}
+
+header li{
+    display: inline;
+    margin-right: 4vw;
+}
+
+header a{
+    color: aliceblue;
+    text-decoration: none;
+}
+
+header a:hover{
+    color: lightskyblue;
+    text-decoration: underline;
+}
+.popular{
+    background-color: bisque;
+    color: aliceblue;
+    height: 95vh;
+    background-image: url(image/wp11799579.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.popular h2{
+    font-size: 25pt;
+}
+
+.popular p{
+    color: #ffcece;
+}
+
+.popular a{
+    color: aliceblue;
+    text-decoration: none;
+    border: 1px solid #ffc481;
+    padding: 10px 20px;
+    border-radius: 4px;
+}
+
+.slogan{
+    background-color: rgb(255, 220, 178);
+    color: rgb(255, 255, 255);
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    line-height: 1.8em;
+}
+
+footer{
+    background-color: rgba(0, 0, 0, 0.493);
+    color: rgb(232, 249, 255);
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    line-height: 1.8em;
+}
+
+.music{
+    display: flex;
+}
+
+.info{
+    width: 50%;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.info h2{
+    font-size: 40px;
+    margin-bottom: 30px;
+    color: rgb(220, 231, 241);
+    justify-content: right;
+    align-items: center;
+}
+
+.info p{
+    text-align: center;
+    line-height: 2em;
+}
+
+.website{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 100px 180px 80px;
+}
+
+.website div{
+    width: 300px;
+    text-align: center;
+
+}
+
+.website img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+.website h2{
+    font-size: 20px;
+    margin-bottom: 20px 0;
+}
